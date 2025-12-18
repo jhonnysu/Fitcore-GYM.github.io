@@ -1,0 +1,128 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>FitCore Gym — Class Schedule</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="header">
+    <div class="container nav">
+      <div class="logo"><span class="logo-icon">💪</span> FitCore Gym</div>
+      <button id="mobileMenuBtn" class="mobile-menu-btn" aria-expanded="false" aria-label="Toggle menu">☰</button>
+      <ul id="navLinks" class="nav-links">
+        <li><a href="index.html">About Us</a></li>
+        <li><a href="membership.html">Membership</a></li>
+        <li><a href="schedule.html" class="active">Class Schedule</a></li>
+      </ul>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <img class="hero-image" src="https://images.unsplash.com/photo-1517836357463-d25dfeac3438?auto=format&fit=crop&w=1400&q=80" alt="Group fitness class" />
+      <div class="hero-overlay"></div>
+      <div class="container hero-content">
+        <h1>Weekly Class Schedule</h1>
+        <p>Filter by category and sign up for classes. (Demo sign-ups are client-side alerts.)</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <h2>Filter Classes</h2>
+          <p class="text-muted">Tap a category below to filter the class list.</p>
+        </div>
+
+        <div class="filter-row" role="toolbar" aria-label="Class filters">
+          <button class="filter-btn active" data-tag="all">All</button>
+          <button class="filter-btn" data-tag="strength">Strength</button>
+          <button class="filter-btn" data-tag="yoga">Yoga</button>
+          <button class="filter-btn" data-tag="hiit">HIIT</button>
+          <button class="filter-btn" data-tag="cardio">Cardio</button>
+          <button class="filter-btn" data-tag="dance">Dance</button>
+        </div>
+
+        <div class="schedule-grid">
+          <!-- each .class-card has dataset 'tags' with comma list -->
+          <div class="class-card" data-tags="strength">
+            <div>
+              <div class="class-meta"><span class="class-title">Strength 101</span><span>Mon • 7:00 AM</span></div>
+              <div class="text-muted">Sarah Johnson</div>
+            </div>
+            <div style="display:flex;gap:.5rem;justify-content:flex-end;margin-top:.5rem">
+              <button class="sign-up-btn filter-btn" data-class="Strength 101" data-trainer="Sarah Johnson" data-time="Mon 7:00 AM">Sign Up</button>
+            </div>
+          </div>
+
+          <div class="class-card" data-tags="yoga">
+            <div>
+              <div class="class-meta"><span class="class-title">Morning Yoga Flow</span><span>Mon • 6:00 PM</span></div>
+              <div class="text-muted">Emily Rodriguez</div>
+            </div>
+            <div style="display:flex;justify-content:flex-end">
+              <button class="sign-up-btn filter-btn" data-class="Morning Yoga Flow" data-trainer="Emily Rodriguez" data-time="Mon 6:00 PM">Sign Up</button>
+            </div>
+          </div>
+
+          <div class="class-card" data-tags="hiit,cardio">
+            <div>
+              <div class="class-meta"><span class="class-title">HIIT Burn</span><span>Tue • 8:00 AM</span></div>
+              <div class="text-muted">Mike Chen</div>
+            </div>
+            <div style="display:flex;justify-content:flex-end">
+              <button class="sign-up-btn filter-btn" data-class="HIIT Burn" data-trainer="Mike Chen" data-time="Tue 8:00 AM">Sign Up</button>
+            </div>
+          </div>
+
+          <div class="class-card" data-tags="cardio">
+            <div>
+              <div class="class-meta"><span class="class-title">Cardio Blast</span><span>Wed • 7:00 PM</span></div>
+              <div class="text-muted">Mike Chen</div>
+            </div>
+            <div style="display:flex;justify-content:flex-end">
+              <button class="sign-up-btn filter-btn" data-class="Cardio Blast" data-trainer="Mike Chen" data-time="Wed 7:00 PM">Sign Up</button>
+            </div>
+          </div>
+
+          <div class="class-card" data-tags="strength">
+            <div>
+              <div class="class-meta"><span class="class-title">Power Lifting</span><span>Thu • 5:00 PM</span></div>
+              <div class="text-muted">Sarah Johnson</div>
+            </div>
+            <div style="display:flex;justify-content:flex-end">
+              <button class="sign-up-btn filter-btn" data-class="Power Lifting" data-trainer="Sarah Johnson" data-time="Thu 5:00 PM">Sign Up</button>
+            </div>
+          </div>
+
+          <div class="class-card" data-tags="dance">
+            <div>
+              <div class="class-meta"><span class="class-title">Dance Fit</span><span>Fri • 6:00 PM</span></div>
+              <div class="text-muted">Emily Rodriguez</div>
+            </div>
+            <div style="display:flex;justify-content:flex-end">
+              <button class="sign-up-btn filter-btn" data-class="Dance Fit" data-trainer="Emily Rodriguez" data-time="Fri 6:00 PM">Sign Up</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div><strong>FitCore Gym</strong><p class="text-muted">Weekly class schedule.</p></div>
+        <div><h4>Links</h4><ul style="list-style:none;padding:0;margin:0"><li><a href="index.html">About</a></li></ul></div>
+        <div><h4>Contact</h4><p class="text-muted">(555) 123-4567</p></div>
+        <div><h4>Hours</h4><p class="text-muted">Mon-Fri: 5am-11pm</p></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2025 FitCore Gym</p></div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
